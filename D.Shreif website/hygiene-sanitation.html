@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hygiene and Sanitation - ANA HALAL CERTIFICATION SERVICES</title>
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* كود شاشة التحميل الخضراء بالـ 4 نقط البيضا */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #22c55e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        #preloader.fade-out {
+            opacity: 0;
+            visibility: hidden;
+        }
+        .dots-loader {
+            display: flex;
+            gap: 10px;
+            align-items: flex-end;
+        }
+        .dots-loader span {
+            width: 14px;
+            height: 14px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            animation: bounce 0.6s infinite alternate;
+        }
+        .dots-loader span:nth-child(2) { animation-delay: 0.15s; width: 12px; height: 12px; }
+        .dots-loader span:nth-child(3) { animation-delay: 0.3s; width: 9px; height: 9px; }
+        .dots-loader span:nth-child(4) { animation-delay: 0.45s; width: 6px; height: 6px; }
+
+        @keyframes bounce {
+            to {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* تنسيق الـ Top Bar المعتمد */
+        .top-bar {
+            background-color: #0f172a !important;
+            color: #94a3b8 !important;
+            font-size: 13px !important;
+            padding: 6px 30px !important;
+            min-height: auto !important;
+            line-height: normal !important;
+            display: flex !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+        }
+        .top-bar a {
+            color: #94a3b8 !important;
+            text-decoration: none !important;
+        }
+        .top-bar a:hover {
+            color: #ffffff !important;
+        }
+
+        /* إخفاء أي أسهم في القوائم الرئيسية */
+        .main-header nav ul li i.fa-solid,
+        .main-header nav ul li a i {
+            display: none !important;
+        }
+
+        /* تنسيق محتوى صفحة Hygiene and Sanitation */
+        .content-section {
+            padding: 80px 0;
+            background-color: #ffffff;
+        }
+        .content-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .intro-flex {
+            display: flex;
+            align-items: flex-start;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        .image-collage {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            justify-content: center;
+        }
+        .text-content {
+            flex: 1.5;
+        }
+        .text-content p {
+            font-size: 15px;
+            color: #334155;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .text-content ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+        .text-content ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 22px;
+            font-size: 15px;
+            color: #334155;
+            line-height: 1.7;
+        }
+        .text-content ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 7px;
+            height: 7px;
+            background-color: #22c55e;
+            border-radius: 1px;
+        }
+
+        /* قسم البروتوكولات بالأسفل */
+        .protocols-section {
+            background-color: #f8fafc;
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+        }
+        .protocols-section h3 {
+            font-size: 22px;
+            color: #0f172a;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+        .protocol-item {
+            margin-bottom: 25px;
+        }
+        .protocol-item:last-child {
+            margin-bottom: 0;
+        }
+        .protocol-item h4 {
+            font-size: 16px;
+            color: #0f172a;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+        .protocol-item p {
+            font-size: 15px;
+            color: #334155;
+            line-height: 1.7;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شاشة التحميل الخضراء -->
+    <div id="preloader">
+        <div class="dots-loader">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Top Bar المعتمد -->
+    <div class="top-bar">
+        <span>Email: ashraffathyy11009@gmail.com</span>
+        <a href="certification-search.html">Certificate Search</a>
+    </div>
+
+    <!-- Main Header & Navigation -->
+   <header class="main-header">
+    <div class="container nav-container">
+        <div class="logo">
+            <span class="logo-text">ANA HALAL CERTIFICATION SERVICES</span>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about-us.html">ABOUT US</a></li>
+                
+                <li class="dropdown-parent">
+                    <a href="governing-halal-certification-committee.html">GOVERNING BODY <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="governing-halal-certification-committee.html">Halal Certification Committee</a></li>
+                        <li><a href="governing-halal-training-committee.html">Halal Training Committee</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown-parent">
+                    <a href="inspector.html">TRAINING OF PERSONNEL <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="inspector.html">Criteria for Halal Inspector</a></li>
+                        <li><a href="supervisor.html">Criteria for Halal Supervisor</a></li>
+                        <li><a href="dhabih.html">Criteria for Certified Dhabih</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown-parent">
+                    <a href="halal-certification.html" class="active">
+                        HALAL CERTIFICATION <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li class="sub-dropdown-parent">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span>Certification for Slaughter House/Meat Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
+                            </a>
+                            <ul class="sub-menu">
+                                <li><a href="certi-criteria-for-personnel.html">Criteria for Personnel</a></li>
+                                <li><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                                <li><a href="slaughter-house.html">Criteria for Slaughter House</a></li>
+                            </ul>
+                        </li>
+                        <li class="sub-dropdown-parent">
+                            <a href="certification-for-other-product.html" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span>Certification for Other Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
+                            </a>
+                            <ul class="sub-menu">
+                                <li><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                                <li><a href="criteria-for-organisation.html">Criteria for Organisation</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="hygiene-sanitation.html" class="active">Hygiene and Sanitation</a></li>
+                        <li><a href="halal-certification-procedure.html">Halal Certification Procedure</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="enquiry-form.html">ENQUIRY</a></li>
+                <li><a href="contact-us.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- Page Banner Header -->
+    <section class="page-banner" style="background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1600&auto=format&fit=crop') no-repeat center center/cover; padding: 100px 0; text-align: center; color: #ffffff;">
+        <div class="container">
+            <h1 style="font-size: 42px; font-weight: 700; margin-bottom: 10px; letter-spacing: 1px;">Hygiene and Sanitation</h1>
+            <p style="font-size: 15px; color: #cbd5e1;"><a href="index.html" style="color: #ffffff; text-decoration: none;">HOME</a> > HALAL CERTIFICATION</p>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="content-section">
+        <div class="content-container">
+            <div class="intro-flex">
+                <div class="image-collage">
+                    <div style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
+                        <div style="background: #22c55e; width: 75px; height: 75px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 26px; box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);">
+                            <i class="fa-solid fa-moon"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=180&auto=format&fit=crop" alt="Halal Food" style="width: 90px; height: 90px; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=380&auto=format&fit=crop" alt="Dishes" style="width: 300px; height: 250px; object-fit: cover; border-radius: 16px; box-shadow: 0 8px 25px rgba(0,0,0,0.1);">
+                    </div>
+                </div>
+
+                <div class="text-content">
+                    <p>Islamic Law strongly emphasizes hygiene and it includes every aspect of personal hygiene, dress, equipment and premise where food is processed or prepared. The objective is to ensure that food produced is absolutely clean and not harmful to health of human beings. Hygiene can be defined as being free from filth, dirt, and prohibited materials; not clean according to Islamic Laws. Several of the aspects Islamic Law emphasizes include:</p>
+                    
+                    <ul>
+                        <li>Premises used for the manufacture, preparation and sale of food and drinks must be clean and free from any elements that can cause infestation from flies, rats, cockroaches, lizards and other similar pests.</li>
+                        <li>Workers in food factories must be healthy, and wear clean protective clothing to prevent dirt contamination.</li>
+                        <li>Equipment used must be clean and washed frequently to ensure cleanliness. Methods of washing are by rinsing with clean running water. Islamic Law allows some saline mixtures.</li>
+                        <li>Toilet and wash rooms must be cleansed regularly with an effective de-contaminant as they can be a source of harmful germs and bacteria.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Cleaning Protocols Section -->
+            <div class="protocols-section">
+                <h3>The following guideline is provided for cleaning protocols</h3>
+                
+                <div class="protocol-item">
+                    <h4>COSMETICS/CLEANERS/SPRAYS :</h4>
+                    <p>Cosmetics, Cleaners, Sprays and similar items made from plants and chemicals are permissible except those that are poisonous and harmful to health and should not contain filth and Alcohol.</p>
+                </div>
+
+                <div class="protocol-item" style="margin-top: 20px;">
+                    <h4>CLOTHING AND EQUIPMENT :</h4>
+                    <p>Clothing and equipment which are made from plants, animal hairs except from pigs and dogs, bones from animals which are Halal, animal skins which have been preserved by tanning except pig and dog skin are all permitted to be used.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: #1e293b; color: #94a3b8; padding: 60px 0 30px 0; border-top: 1px solid #334155;">
+        <div class="container" style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; padding: 0 20px;">
+            <div style="flex: 1; min-width: 280px;">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+                    <div style="background: #22c55e; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff;">
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                    <span style="color: #fff; font-weight: bold; font-size: 14px;">ANA HALAL CERTIFICATION SERVICES</span>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; margin-bottom: 15px;">ANA HALAL CERTIFICATION SERVICES is a registered society.</p>
+                <p style="font-size: 14px; line-height: 1.6;">ANA HALAL CERTIFICATION SERVICES has been started to provide Job Oriented training to Muslim Youth for preparation of Islamic Food and also run the awareness campaign for food and Nutrition among the Muslims.</p>
+            </div>
+            
+            <div style="min-width: 200px;">
+                <h3 style="color: #fff; font-size: 18px; margin-bottom: 20px; border-bottom: 2px solid #22c55e; display: inline-block; padding-bottom: 5px;">Company</h3>
+                <ul style="list-style: none; padding: 0; line-height: 2.2;">
+                    <li><a href="index.html" style="color: #94a3b8; text-decoration: none;">Home</a></li>
+                    <li><a href="about-us.html" style="color: #94a3b8; text-decoration: none;">About ANA HALAL CERTIFICATION SERVICES</a></li>
+                    <li><a href="#" style="color: #94a3b8; text-decoration: none;">Mission and Vision</a></li>
+                    <li><a href="#" style="color: #94a3b8; text-decoration: none;">Find Your Company</a></li>
+                    <li><a href="enquiry-form.html" style="color: #94a3b8; text-decoration: none;">Enquiry Form</a></li>
+                    <li><a href="contact-us.html" style="color: #94a3b8; text-decoration: none;">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 40px; font-size: 13px; border-top: 1px solid #334155; padding-top: 20px;">
+            copyright@2023. ANA HALAL CERTIFICATION SERVICES
+        </div>
+    </footer>
+
+    <!-- سكربت التحميل -->
+    <script>
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(function() {
+                preloader.classList.add('fade-out');
+            }, 500);
+        });
+    </script>
+</body>
+</html>

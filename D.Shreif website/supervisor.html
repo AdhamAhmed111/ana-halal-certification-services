@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criteria for Halal Supervisor - ANA HALAL CERTIFICATION SERVICES</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+        }
+
+        /* شاشة التحميل */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #28a745;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 99999;
+            transition: opacity 0.4s ease;
+        }
+        .loader-dots {
+            display: flex;
+            gap: 8px;
+            align-items: flex-end;
+        }
+        .loader-dots div {
+            background-color: #fff;
+            border-radius: 4px;
+            animation: bounce 0.6s infinite alternate;
+        }
+        .loader-dots div:nth-child(1) { width: 14px; height: 14px; animation-delay: 0.1s; }
+        .loader-dots div:nth-child(2) { width: 12px; height: 12px; animation-delay: 0.2s; }
+        .loader-dots div:nth-child(3) { width: 10px; height: 10px; animation-delay: 0.3s; }
+        .loader-dots div:nth-child(4) { width: 8px; height: 8px; animation-delay: 0.4s; }
+
+        @keyframes bounce {
+            to { transform: translateY(-12px); }
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: #191c21;
+            color: #ffffff;
+            padding: 8px 5%;
+            font-size: 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .top-bar a {
+            color: #ffffff !important;
+            text-decoration: none;
+        }
+        .top-bar a:hover {
+            color: #28a745 !important;
+        }
+        
+        /* Main Header */
+        .main-header {
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .brand-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        .brand-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: #00873e;
+            letter-spacing: 0.3px;
+            line-height: 1.2;
+        }
+
+        /* Navbar */
+        .nav-menu ul {
+            list-style: none !important;
+            display: flex !important;
+            gap: 18px !important;
+            align-items: center !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        .nav-menu ul li {
+            position: relative;
+        }
+        .nav-menu ul li a {
+            text-decoration: none !important;
+            color: #333 !important;
+            font-weight: 600 !important;
+            font-size: 13px !important;
+        }
+        .nav-menu ul li a:hover {
+            color: #28a745 !important;
+        }
+        
+       /* Dropdown Clean Fix */
+            .nav-menu ul {
+                list-style: none !important;
+                display: flex !important;
+                gap: 18px !important;
+                align-items: center !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+            .nav-menu ul li {
+                position: relative !important;
+            }
+
+            .nav-menu ul li a {
+                text-decoration: none !important;
+                color: #333 !important;
+                font-weight: 600 !important;
+                font-size: 13px !important;
+                display: block !important;
+                padding: 10px 0 !important;
+            }
+
+            .nav-menu ul li a:hover {
+                color: #28a745 !important;
+            }
+
+            /* القوائم المنسدلة مخفية تماماً في الحالة العادية */
+            .nav-menu .dropdown-menu {
+                display: none !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                background: #fff !important;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+                list-style: none !important;
+                padding: 8px 0 !important;
+                width: 250px !important;
+                border-radius: 4px !important;
+                z-index: 1100 !important;
+                flex-direction: column !important;
+            }
+
+            /* إظهار القائمة الرئيسية عند الهوفر فقط */
+            .nav-menu .dropdown-parent:hover > .dropdown-menu {
+                display: flex !important;
+            }
+
+            /* القوائم الفرعية مخفية أيضاً */
+            .nav-menu .sub-menu {
+                display: none !important;
+                position: absolute !important;
+                top: 0 !important;
+                left: 100% !important;
+                background: #fff !important;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+                list-style: none !important;
+                padding: 8px 0 !important;
+                width: 260px !important;
+                border-radius: 4px !important;
+                z-index: 1200 !important;
+                flex-direction: column !important;
+            }
+
+            /* إظهار القائمة الفرعية عند الهوفر فقط */
+            .nav-menu .sub-dropdown-parent:hover > .sub-menu {
+                display: flex !important;
+            }
+
+            .nav-menu .dropdown-menu li a, 
+            .nav-menu .sub-menu li a {
+                display: block !important;
+                padding: 8px 15px !important;
+                color: #333 !important;
+                font-size: 13px !important;
+                font-weight: normal !important;
+            }
+
+            .nav-menu .dropdown-menu li a:hover, 
+            .nav-menu .sub-menu li a:hover {
+                background-color: #f8f9fa !important;
+                color: #28a745 !important;
+            }
+        /* Banner */
+        .page-banner {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            padding: 60px 5%;
+            text-align: center;
+            color: #fff;
+        }
+        
+        .hex-img-container {
+            flex: 1;
+            min-width: 280px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .hex-img-container img {
+            width: 100%;
+            max-width: 340px;
+            height: auto;
+            object-fit: contain;
+        }
+        body {
+            animation: forceSlideDown 1s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+        }
+
+        @keyframes forceSlideDown {
+            0% {
+                opacity: 0;
+                transform: translateY(-35px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شاشة التحميل -->
+    <div id="preloader">
+        <div class="loader-dots">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div>Email: ashraffathyy11009@gmail.com</div>
+        <div>
+            <a href="certification-search.html">Certificate Search</a>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-wrapper">
+                <span class="brand-title">ANA HALAL CERTIFICATION SERVICES<br></span>
+            </a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about-us.html">ABOUT US</a></li>
+                    
+                    <li class="dropdown-parent" style="position: relative;">
+                        <a href="governing-halal-certification-committee.html">GOVERNING BODY <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="governing-halal-certification-committee.html">Halal Certification Committee</a></li>
+                            <li><a href="governing-halal-training-committee.html">Halal Training Committee</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-parent" style="position: relative;">
+                        <a href="inspector.html">TRAINING OF PERSONNEL <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="inspector.html">Criteria for Halal Inspector</a></li>
+                            <li><a href="supervisor.html">Criteria for Halal Supervisor</a></li>
+                            <li><a href="dhabih.html">Criteria for Certified Dhabih</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-parent" style="position: relative;">
+                        <a href="halal-certification.html">HALAL CERTIFICATION <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                        <ul class="dropdown-menu" style="width: 400px;">
+                            <li class="sub-dropdown-parent" style="position: relative; width: 100%;">
+                                <a href="#" style="display: block; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px; font-weight: bold;">Certification for Slaughter House/Meat Product</a>
+                                <ul class="sub-menu">
+                                    <li style="width: 100%;"><a href="certi-criteria-for-personnel.html">Criteria for Personnel</a></li>
+                                    <li style="width: 100%;"><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                                    <li style="width: 100%;"><a href="slaughter-house.html">Criteria for Slaughter House</a></li>
+                                </ul>
+                            </li>
+                            <li class="sub-dropdown-parent" style="position: relative; width: 100%; border-top: 1px solid #eee;">
+                                <a href="#" style="display: block; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px; font-weight: bold;">Certification for Other Product</a>
+                                <ul class="sub-menu">
+                                    <li style="width: 100%;"><a href="criteria-for-organisation.html">Criteria for Organisation</a></li>
+                                    <li style="width: 100%;"><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                                </ul>
+                            </li>
+                            <li style="width: 100%; border-top: 1px solid #eee;"><a href="hygiene-sanitation.html">Hygiene and Sanitation</a></li>
+                            <li style="width: 100%;"><a href="halal-certification-procedure.html">Halal Certification Procedure</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="enquiry-form.html">ENQUIRY</a></li>
+                    <li><a href="contact-us.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <h1 style="font-size: 40px; margin-bottom: 10px; font-weight: bold;">Criteria for Halal Supervisor</h1>
+        <p style="font-size: 14px; color: #ddd;"><a href="index.html" style="color: #fff; text-decoration: none;">HOME</a> > TRAINING OF PERSONNEL</p>
+    </section>
+
+    <!-- Main Content -->
+    <section style="padding: 60px 10%; background: #fff;">
+        <div style="display: flex; gap: 50px; align-items: flex-start; flex-wrap: wrap;">
+            
+            <div class="hex-img-container">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=500&auto=format&fit=crop" alt="Halal Supervisor Criteria">
+            </div>
+
+            <div style="flex: 2; min-width: 320px;">
+                <p style="color: #333; font-size: 17px; font-weight: 500; line-height: 1.6; margin-bottom: 25px;">
+                    To Qualify as an ANA HALAL CERTIFICATION SERVICES HALAL Supervisor (IHS), an applicant must meet the following criteria:
+                </p>
+                <ul style="list-style: none; padding: 0; color: #333; font-size: 16px; line-height: 1.9;">
+                    <li style="margin-bottom: 16px; position: relative; padding-left: 25px;">
+                        <span style="position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: #28a745;"></span>
+                        Must be a practicing Muslim, twenty one (21) years of age or older;
+                    </li>
+                    <li style="margin-bottom: 16px; position: relative; padding-left: 25px;">
+                        <span style="position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: #28a745;"></span>
+                        Must be trained in the Islamic method of slaughtering/ food preparation, preferably graduate in the relevant field and be knowledgeable about food ingredients and consumer products.
+                    </li>
+                    <li style="margin-bottom: 16px; position: relative; padding-left: 25px;">
+                        <span style="position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: #28a745;"></span>
+                        Must be knowledgeable and conversant in the ANA HALAL CERTIFICATION SERVICES HALAL CERTIFICATION procedures.
+                    </li>
+                    <li style="margin-bottom: 16px; position: relative; padding-left: 25px;">
+                        <span style="position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: #28a745;"></span>
+                        Must be familiar with the Local food regulations concerning farm animals, processed food/meats and packing requirements.
+                    </li>
+                    <li style="margin-bottom: 16px; position: relative; padding-left: 25px;">
+                        <span style="position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: #28a745;"></span>
+                        Must have attended and passed 10 day ANA HALAL CERTIFICATION SERVICES Supervisor training.
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px;">
+            <h3 style="font-size: 19px; font-weight: bold; color: #22252a; margin-bottom: 10px; border-bottom: 2px solid #28a745; display: inline-block; padding-bottom: 5px;">REGISTRATION FEES</h3>
+            <p style="color: #444; font-size: 16px; margin-top: 10px; line-height: 1.6;">
+                ANA HALAL CERTIFICATION SERVICES Charge an annual fees of Rs. 500/- For Registration of ANA HALAL CERTIFICATION SERVICES certified HALAL Supervisor.
+            </p>
+        </div>
+
+        <div style="margin-top: 40px;">
+            <h3 style="font-size: 19px; font-weight: bold; color: #22252a; margin-bottom: 10px; border-bottom: 2px solid #28a745; display: inline-block; padding-bottom: 5px;">TRAINING</h3>
+            <p style="color: #444; font-size: 16px; margin-top: 10px; line-height: 1.7;">
+                ANA HALAL CERTIFICATION SERVICES Regularly conduct (Non Residential) Training for training the eligible muslim Youth for being registered HALAL Supervisor. Interested candidates may mail to ashraffathyy11009@gmail.com. The training fees and venue are decided time to time.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer المطابق للصورة الثانية تماماً -->
+    <footer style="background: #22252a; color: #fff; padding: 50px 5% 20px 5%;">
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; border-bottom: 1px solid #444; padding-bottom: 30px;">
+            <div style="flex: 1; min-width: 300px;">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <img src="https://ANA HALAL CERTIFICATION SERVICES.in/wp-content/uploads/2023/10/ANA HALAL CERTIFICATION SERVICES-logo-white.png" alt="ANA HALAL CERTIFICATION SERVICES Logo" style="width: 45px; height: auto;" onerror="this.style.display='none'">
+                    <h4 style="margin: 0; font-size: 15px; color: #fff; line-height: 1.3;">ANA HALAL CERTIFICATION SERVICES<br>AWARENESS SOCIETY</h4>
+                </div>
+                <p style="color: #aaa; font-size: 13px; line-height: 1.6; margin-bottom: 10px;">ANA HALAL CERTIFICATION SERVICES is a registered society.</p>
+                <p style="color: #aaa; font-size: 13px; line-height: 1.6;">ANA HALAL CERTIFICATION SERVICES has been started to provide Job Oriented training to Muslim Youth for preparation of Islamic Food and also run the awareness campaign for food and Nutrition among the Muslims.</p>
+            </div>
+            
+            <div style="flex: 1; min-width: 200px;">
+                <h4 style="margin-bottom: 15px; font-size: 16px; color: #fff; border-bottom: 2px solid #28a745; display: inline-block; padding-bottom: 5px;">Company</h4>
+                <ul style="list-style: none; padding: 0; font-size: 13px; line-height: 2.2;">
+                    <li><a href="index.html" style="color: #aaa; text-decoration: none;">Home</a></li>
+                    <li><a href="about-us.html" style="color: #aaa; text-decoration: none;">About ANA HALAL CERTIFICATION SERVICES</a></li>
+                    <li><a href="mission-and-vision.html" style="color: #aaa; text-decoration: none;">Mission and Vision</a></li>
+                    <li><a href="find-your-company.html" style="color: #aaa; text-decoration: none;">Find Your Company</a></li>
+                    <li><a href="enquiry-form.html" style="color: #aaa; text-decoration: none;">Enquiry Form</a></li>
+                    <li><a href="contact-us.html" style="color: #aaa; text-decoration: none;">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center; padding-top: 20px; color: #777; font-size: 12px;">
+            copyright@2023. ANA HALAL CERTIFICATION SERVICES
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                const preloader = document.getElementById('preloader');
+                preloader.style.opacity = '0';
+                setTimeout(function() {
+                    preloader.style.display = 'none';
+                }, 400);
+            }, 400);
+        });
+    </script>
+</body>
+</html>

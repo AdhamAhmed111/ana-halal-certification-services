@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certification for Other Product - ANA HALAL CERTIFICATION SERVICES</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .forced-hero-banner {
+            position: relative !important;
+            width: 100% !important;
+            height: 450px !important;
+            background-color: #1e293b !important;
+            overflow: hidden !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+        }
+        .forced-hero-banner img {
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+            z-index: 1 !important;
+        }
+        .forced-hero-banner .hero-overlay {
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)) !important;
+            z-index: 2 !important;
+        }
+        .forced-hero-banner .forced-hero-content {
+            position: relative !important;
+            z-index: 3 !important;
+            text-align: center !important;
+            color: #ffffff !important;
+        }
+        .main-header nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+        }
+        .main-header nav ul li {
+            position: relative;
+        }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            list-style: none;
+            padding: 10px 0;
+            min-width: 290px;
+            z-index: 999;
+            border-radius: 6px;
+        }
+        .main-header nav ul li:hover > .dropdown-menu {
+            display: block;
+        }
+        .dropdown-menu li {
+            position: relative;
+        }
+        .dropdown-menu li a {
+            color: #1e293b !important;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            text-transform: none !important;
+            font-weight: 500;
+            transition: background 0.2s;
+            text-decoration: none;
+        }
+        .dropdown-menu li a:hover {
+            background-color: #f1f5f9;
+            color: #16a34a !important;
+        }
+        .dropdown-submenu {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 100%;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            list-style: none;
+            padding: 10px 0;
+            min-width: 260px;
+            border-radius: 6px;
+            z-index: 1000;
+        }
+        .dropdown-menu li:hover > .dropdown-submenu {
+            display: block;
+        }
+        .content-section {
+            padding: 70px 0;
+            background-color: #ffffff;
+        }
+        .content-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .content-image-box {
+            flex: 1;
+            min-width: 320px;
+            text-align: center;
+        }
+        .content-image-box img {
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        .content-text-box {
+            flex: 1.3;
+            min-width: 320px;
+        }
+        .criteria-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .criteria-list li {
+            position: relative;
+            padding-right: 25px;
+            margin-bottom: 20px;
+            font-size: 16px;
+            color: #334155;
+            line-height: 1.7;
+        }
+        .criteria-list li::before {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 8px;
+            width: 8px;
+            height: 8px;
+            background-color: #16a34a;
+            border-radius: 2px;
+        }
+        #dot-spinner {
+            display: flex;
+            gap: 6px;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            animation: bounce 1.2s infinite ease-in-out both;
+        }

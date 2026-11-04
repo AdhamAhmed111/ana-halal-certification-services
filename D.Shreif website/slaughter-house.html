@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criteria for Slaughter House - ANA HALAL</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- تنسيق شاشة التحميل والمظهر العام -->
+    <style>
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #22c55e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 99999;
+            transition: opacity 0.4s ease;
+        }
+        .loader-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .loader-boxes span {
+            background-color: #ffffff;
+            border-radius: 4px;
+            animation: bounce 1.2s infinite ease-in-out both;
+        }
+        .loader-boxes span:nth-child(1) { width: 14px; height: 14px; animation-delay: -0.4s; }
+        .loader-boxes span:nth-child(2) { width: 10px; height: 10px; animation-delay: -0.2s; }
+        .loader-boxes span:nth-child(3) { width: 6px; height: 6px; animation-delay: 0s; }
+        .loader-boxes span:nth-child(4) { width: 4px; height: 4px; animation-delay: 0.2s; }
+
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1.0); }
+        }
+
+        /* تنسيق مخصص للـ Footer لضمان وضوح النصوص والألوان */
+        .main-footer {
+            background-color: #0d1b2a;
+            color: #cbd5e1;
+            padding: 50px 0 20px 0;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            margin-bottom: 30px;
+        }
+        .main-footer h3 {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .main-footer h4 {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .main-footer p {
+            color: #94a3b8;
+            margin-bottom: 12px;
+        }
+        .main-footer ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .main-footer ul li {
+            margin-bottom: 8px;
+        }
+        .main-footer ul li a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        .main-footer ul li a:hover {
+            color: #22c55e;
+            text-decoration: underline;
+        }
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #1e293b;
+            padding-top: 20px;
+            color: #64748b;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شاشة التحميل -->
+    <div id="preloader">
+        <div class="loader-boxes">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span>Email: ashraffathyy11009@gmail.com</span>
+            <a href="certification-search.html" class="top-link">Certificate Search</a>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+   <header class="main-header">
+    <div class="container nav-container">
+        <div class="logo">
+            <span class="logo-text">ANA HALAL CERTIFICATION SERVICES</span>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about-us.html">ABOUT US</a></li>
+                
+                <li class="dropdown-parent">
+                    <a href="governing-halal-certification-committee.html">GOVERNING BODY <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="governing-halal-certification-committee.html">Halal Certification Committee</a></li>
+                        <li><a href="governing-halal-training-committee.html">Halal Training Committee</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown-parent">
+                    <a href="inspector.html">TRAINING OF PERSONNEL <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="inspector.html">Criteria for Halal Inspector</a></li>
+                        <li><a href="supervisor.html">Criteria for Halal Supervisor</a></li>
+                        <li><a href="dhabih.html">Criteria for Certified Dhabih</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown-parent">
+                    <a href="halal-certification.html" class="active">
+                        HALAL CERTIFICATION <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li class="sub-dropdown-parent">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center;" class="active-sub">
+                                <span>Certification for Slaughter House</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
+                            </a>
+                            <ul class="sub-menu">
+                                <li><a href="certi-criteria-for-personnel.html">Criteria for Personnel</a></li>
+                                <li><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                                <li><a href="slaughter-house.html" class="active-sub">Criteria for Slaughter House</a></li>
+                            </ul>
+                        </li>
+                        <li class="sub-dropdown-parent">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span>Certification for Other Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
+                            </a>
+                            <ul class="sub-menu">
+                                <li><a href="criteria-for-organisation.html">Criteria for Organisation</a></li>
+                                <li><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="hygiene-sanitation.html">Hygiene and Sanitation</a></li>
+                        <li><a href="halal-certification-procedure.html">Halal Certification Procedure</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="enquiry-form.html">ENQUIRY</a></li>
+                <li><a href="contact-us.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- Page Hero Section -->
+    <section class="page-hero" style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80') !important; background-size: cover !important; background-position: center !important; height: 320px; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff;">
+        <div class="page-hero-content">
+            <h1 style="color: #fff; font-size: 42px; font-weight: bold; margin-bottom: 10px;">Criteria for Slaughter House</h1>
+            <div class="breadcrumb" style="color: #ddd; font-size: 14px;">
+                <a href="index.html" style="color: #fff; text-decoration: none;">HOME</a> &gt; CERTIFICATION FOR SLAUGHTER HOUSE/MEAT PRODUCT
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section style="padding: 60px 0; background: #fff;">
+        <div style="max-width: 1000px; margin: 0 auto; padding: 0 20px;">
+            
+            <p style="color: #333; font-size: 16px; margin-bottom: 25px; line-height: 1.7;">The dhabih must adhere to the following guidelines when performing dhabihah:</p>
+
+            <div>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>The animal must be slaughtered by a registered ANA HALAL CERTIFICATION SERVICES Dhabih.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>The animal must be alive before slaughtering (this can be determined by the movement of the animal).</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>The animal's head should face the direction of Mecca (Ka'aba).</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>VAJU should be made before starting of slaughtering of animals by dhabih.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>All knives used for slaughtering must meet the following specification:
+                        <ul style="list-style: none; padding-left: 20px; margin-top: 8px;">
+                            <li style="margin-bottom: 6px;">(a) All knives must be sharpened on a grinding stone and a smooth stone after each animal sacrifice.</li>
+                            <li style="margin-bottom: 6px;">(b) Use a 16-inch knife when slaughtering cattle, a 12-inch knife when slaughtering calves, sheep, goats, and lambs, a 10-inch knife when slaughtering poultry.</li>
+                        </ul>
+                    </li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>Animals should be slaughtered one at a time. No other animal should be in the slaughtering area when another animal is being slaughtered.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>When slaughtering an animal, the Dhabih must recite, "Bismillah-allahu Akbar".</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>When slaughtering, the animal's esophagus, trachea, carotid arteries and jugular veins must be cut swiftly to ensure the fullest possible bleeding of the animal. This shall ensure its quick death.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>The neck should neither be completely severed nor broken in the process.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>The cutting stroke must be continuous and employed without hesitation.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>All vital parts must be severed.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>No hacking or stabbing is allowed during the slaughtering or any other action which causes tearing, or lacerations of the flesh. The cut must be clean and smooth.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>The animal's head must not be skinned or in the case of poultry, must not be submerged in water until the animal is motionless and not exhibiting any signs of life and otherwise is determined to be dead.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>Cold water should be used during poultry processing in order to reduce the possibility of cross contamination.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>Halal meat under no circumstance shall be cross-contaminated with non-Halal meat or pork in the slaughterhouse, processing and packing plant, freezers, or chillers when loading and unloading.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>Equipment used for killing haram animal must not be used for slaughtering animals meant for Halal consumption.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>The slaughtering area must, at all times, be free of contamination from all other non-Halal meat and animal feces.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>Stunning the animal before slaughtering is not recommended. The animal must be alive (i.e., the heart and brain must be functioning) before slaughtering.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>If the animal is stunned for any justifiable reason, it should not kill the animal or sere its spinal cord. If the animal is shocked electrically, the current passed through the animal should not cause death.</li>
+                    <li style="position: relative; padding-left: 20px; margin-bottom: 15px; color: #444; line-height: 1.7;"><span style="position: absolute; left: 0; top: 8px; width: 8px; height: 8px; background-color: #16a34a; display: inline-block;"></span>All methods used to stun the animal prior to its slaughter must be fully investigated before such method is approved. All proposed methods used to stun the animal prior to its slaughter must meet the following criteria:
+                        <ul style="list-style: none; padding-left: 20px; margin-top: 8px;">
+                            <li style="margin-bottom: 6px;">(a) Any method employed to stun the animal prior to its slaughter should cause less pain to the animal than the actual prescribed slaughter.</li>
+                            <li style="margin-bottom: 6px;">(b) Any method employed to stun the animal prior to its slaughter should not result in death.</li>
+                            <li style="margin-bottom: 6px;">(c) Any method employed to stun the animal prior to its slaughter must be free of doubt (Shabha).</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3 style="color: #1a202c; font-size: 20px; margin-top: 35px; margin-bottom: 15px; font-weight: bold;">SUGGESTED PROTOCOL FOR SLAUGHTERING LARGE ANIMALS:</h3>
+                <p style="color: #444; font-size: 16px; line-height: 1.7;">The animals are driven into a pen, one at a time and thereafter, one of its hind legs should be shackled and attached to a chain and hoist which causes its fore legs to rest or barely rest on the ground. A device may be used to slip a nuzzle over the jaws (muzzle) of the animal and thereafter its head is drawn backward which should expose the neck completely for slaughter.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div>
+                <h3>ANA HALAL CERTIFICATION SERVICES</h3>
+                <p>ANA HALAL CERTIFICATION SERVICES is a registered society.</p>
+                <p>ANA HALAL CERTIFICATION SERVICES has been started to provide Job Oriented training to Muslim Youth for preparation of Islamic Food and also run the awareness campaign for food and nutrition among the Muslims.</p>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About ANA HALAL CERTIFICATION SERVICES</a></li>
+                    <li><a href="#">Mission and Vision</a></li>
+                    <li><a href="#">Find Your Company</a></li>
+                    <li><a href="enquiry-form.html">Enquiry Form</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © 2026. ANA HALAL</p>
+        </div>
+    </footer>
+
+    <!-- سكريبت إخفاء شاشة التحميل -->
+    <script>
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                setTimeout(() => {
+                    preloader.style.opacity = '0';
+                    setTimeout(() => {
+                        preloader.style.display = 'none';
+                    }, 400);
+                }, 500);
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

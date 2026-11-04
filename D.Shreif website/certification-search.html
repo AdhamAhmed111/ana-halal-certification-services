@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certification Search - ANA HALAL CERTIFICATION SERVICES</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* تنسيقات خاصة بصفحة Certification Search */
+        section.page-hero {
+            background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop') !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            height: 450px !important;
+        }
+        .search-section {
+            padding: 60px 0;
+            background-color: #f8fafc;
+        }
+        .search-card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+        .search-card h3 {
+            font-size: 20px;
+            color: #1e293b;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        .search-group {
+            margin-bottom: 20px;
+        }
+        .search-group input {
+            width: 100%;
+            padding: 14px 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 14px;
+            color: #1e293b;
+            background-color: #fff;
+            transition: border-color 0.3s ease;
+        }
+        .search-group input:focus {
+            outline: none;
+            border-color: #16a34a;
+            box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+        }
+        .search-btn {
+            background-color: #16a34a;
+            color: #ffffff;
+            border: none;
+            padding: 12px 30px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background-color 0.3s ease;
+        }
+        .search-btn:hover {
+            background-color: #15803d;
+        }
+        .min-length-text {
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 10px;
+            display: block;
+        }
+        /* تنسيق رسالة الخطأ */
+        #search-result-message {
+            margin-top: 20px;
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            display: none;
+            text-align: center;
+            background-color: #fee2e2;
+            color: #dc2626;
+            border: 1px solid #f87171;
+            transition: opacity 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Preloader (شاشة التحميل الخضراء) -->
+    <div id="preloader">
+        <div class="dots-loader">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span>Email: info@anahalalcert.com</span>
+            <a href="certification-search.html" class="top-link">Certificate Search</a>
+        </div>
+    </div>
+
+   <!-- Main Navigation -->
+<header class="main-header">
+    <div class="container nav-container">
+        <div class="logo">
+            <span class="logo text">ANA HALAL CERTIFICATION SERVICES</span>
+        </div>
+        <nav>
+            <ul style="list-style: none; display: flex; gap: 18px; align-items: center; margin: 0; padding: 0;">
+                <li><a href="index.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">HOME</a></li>
+                <li><a href="about-us.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">ABOUT US</a></li>
+                
+                <!-- Governing Body -->
+                <li class="dropdown-parent" style="position: relative;">
+                    <a href="governing-halal-certification-committee.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">GOVERNING BODY <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu" style="display: none; position: absolute; top: 100%; left: 0; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; min-width: 260px; padding: 10px 0; z-index: 1000;">
+                        <li><a href="governing-halal-certification-committee.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Halal Certification Committee</a></li>
+                        <li><a href="governing-halal-training-committee.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Halal Training Committee</a></li>
+                    </ul>
+                </li>
+
+                <!-- Training of Personnel -->
+                <li class="dropdown-parent" style="position: relative;">
+                    <a href="inspector.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">TRAINING OF PERSONNEL <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu" style="display: none; position: absolute; top: 100%; left: 0; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; min-width: 240px; padding: 10px 0; z-index: 1000;">
+                        <li><a href="inspector.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Halal Inspector</a></li>
+                        <li><a href="supervisor.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Halal Supervisor</a></li>
+                        <li><a href="dhabih.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Certified Dhabih</a></li>
+                    </ul>
+                </li>
+
+                <!-- Halal Certification -->
+                <li class="dropdown-parent" style="position: relative;">
+                    <a href="halal-certification.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">HALAL CERTIFICATION <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu" style="display: none; position: absolute; top: 100%; left: 0; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; min-width: 260px; padding: 10px 0; z-index: 1000;">
+                        
+                        <!-- 1. Certification for Slaughter House -->
+                        <li class="sub-dropdown-parent" style="position: relative;">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px;">
+                                <span>Certification for Slaughter House</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px; margin-left: 8px;"></i>
+                            </a>
+                            <ul class="sub-menu" style="display: none; position: absolute; top: 0; left: 100%; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; min-width: 240px; padding: 10px 0; z-index: 1000;">
+                                <li><a href="certi-criteria-for-personnel.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Personnel</a></li>
+                                <li><a href="criteria-for-preparation-area.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Preparation Area</a></li>
+                                <li><a href="slaughter-house.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Slaughter House</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- 2. Certification for Other Product -->
+                        <li class="sub-dropdown-parent" style="position: relative;">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px;">
+                                <span>Certification for Other Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px; margin-left: 8px;"></i>
+                            </a>
+                            <ul class="sub-menu" style="display: none; position: absolute; top: 0; left: 100%; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; min-width: 240px; padding: 10px 0; z-index: 1000;">
+                                <li><a href="criteria-for-organisation.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Organisation</a></li>
+                                <li><a href="criteria-for-preparation-area.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Preparation Area</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- 3. Hygiene and Sanitation -->
+                        <li><a href="hygiene-sanitation.html" style="display: block; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px;">Hygiene and Sanitation</a></li>
+                        
+                        <!-- 4. Halal Certification Procedure -->
+                        <li><a href="halal-certification-procedure.html" style="display: block; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px;">Halal Certification Procedure</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="enquiry-form.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">ENQUIRY</a></li>
+                <li><a href="contact-us.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+    <!-- Page Hero Banner -->
+    <section class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Certification Search</h1>
+            <div class="breadcrumb">
+                <a href="index.html" style="color: #cbd5e1; text-decoration: none;">HOME</a> &gt; CERTIFICATION SEARCH
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-card">
+                <h3>Fill the Certification Number.</h3>
+                <form id="search-form" onsubmit="handleSearch(event)">
+                    <div class="search-group">
+                        <input type="text" id="cert-input" name="cert_number" placeholder="Enter Certification Number *" required minlength="3">
+                    </div>
+                    <button type="submit" class="search-btn">SEARCH</button>
+                </form>
+                <span class="min-length-text">Minimum length is 3</span>
+                
+                <!-- مكان ظهور رسالة الخطأ -->
+                <div id="search-result-message">Invalid Certificate Number. Please check and try again.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" style="background-color: #0f172a; color: #cbd5e1; padding: 50px 0 20px 0;">
+        <div class="container footer-grid" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 30px;">
+            <div class="footer-col" style="flex: 1; min-width: 280px;">
+                <div class="footer-logo" style="margin-bottom: 15px;">
+                    <span style="color: #ffffff; font-weight: bold;">ANA HALAL CERTIFICATION SERVICES</span>
+                </div>
+                <p>ANA HALAL CERTIFICATION SERVICES is a registered society.</p>
+            </div>
+            <div class="footer-col" style="flex: 1; min-width: 200px;">
+                <h4 style="color: #ffffff; margin-bottom: 15px; border-bottom: 2px solid #16a34a; display: inline-block; padding-bottom: 5px;">Company</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 8px;"><a href="index.html" style="color: #cbd5e1; text-decoration: none;">Home</a></li>
+                    <li style="margin-bottom: 8px;"><a href="about-us.html" style="color: #cbd5e1; text-decoration: none;">About ANA HALAL CERTIFICATION SERVICES</a></li>
+                    <li style="margin-bottom: 8px;"><a href="enquiry-form.html" style="color: #cbd5e1; text-decoration: none;">Enquiry Form</a></li>
+                    <li style="margin-bottom: 8px;"><a href="contact-us.html" style="color: #cbd5e1; text-decoration: none;">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright-bar" style="border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 20px; text-align: center;">
+            <p>copyright@2026. ANA HALAL CERTIFICATION SERVICES. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script لإظهار رسالة الخطأ لثانية واحدة ثم إخفائها -->
+    <script type="module">
+        import { db, doc, getDoc, certId } from './firebase-config.js';
+        window.fetchCert = async function(num) {
+            const snap = await getDoc(doc(db, 'certificates', certId(num)));
+            return snap.exists() ? snap.data() : null;
+        };
+    </script>
+    <script>
+        window.addEventListener('load', function () {
+            const preloader = document.getElementById('preloader');
+            if(preloader) {
+                setTimeout(() => {
+                    preloader.style.opacity = '0';
+                    setTimeout(() => { preloader.style.display = 'none'; }, 500);
+                }, 600);
+            }
+        });
+
+        async function handleSearch(event) {
+            event.preventDefault();
+            const query = document.getElementById('cert-input').value.trim();
+            const msgBox = document.getElementById('search-result-message');
+            
+           let foundCert = null;
+            try {
+                foundCert = await window.fetchCert(query);
+            } catch (err) {
+                console.error(err);
+            }
+            let oldResult = document.getElementById('search-result-container');
+            if (oldResult) oldResult.remove();
+
+            if (foundCert) {
+                msgBox.style.display = 'none';
+                
+                const resultContainer = document.createElement('div');
+                resultContainer.id = 'search-result-container';
+                // تكبير العرض وجعله مريحاً للعين وبستايل جدول احترافي
+                resultContainer.style.cssText = 'margin-top: 25px; background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); text-align: left; border: 1px solid #e2e8f0; width: 100%; max-width: 800px; margin-left: auto; margin-right: auto;';
+                
+                const statusBg = foundCert.status === 'Active' ? '#dcfce7' : '#fee2e2';
+                const statusColor = foundCert.status === 'Active' ? '#166534' : '#991b1b';
+
+                resultContainer.innerHTML = `
+                    <h3 style="color: #16a34a; margin-bottom: 20px; font-size: 20px; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px;">Certificate Details</h3>
+                    <table style="width: 100%; border-collapse: collapse; font-size: 14px; color: #334155;">
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; width: 30%; color: #64748b;">Title</td>
+                            <td style="padding: 12px;">${foundCert.title}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Certificate Number</td>
+                            <td style="padding: 12px; font-weight: bold; color: #0f172a;">${foundCert.number}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Provider</td>
+                            <td style="padding: 12px;">${foundCert.provider}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Company Name</td>
+                            <td style="padding: 12px;">${foundCert.companyName}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Company Address</td>
+                            <td style="padding: 12px;">${foundCert.companyAddress}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Product Scope</td>
+                            <td style="padding: 12px;">${foundCert.productScope}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Product Nature</td>
+                            <td style="padding: 12px;">${foundCert.productNature}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Validity Period</td>
+                            <td style="padding: 12px;">${foundCert.validityPeriod}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Issue Date</td>
+                            <td style="padding: 12px;">${foundCert.issueDate}</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #f1f5f9;">
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Expiry Date</td>
+                            <td style="padding: 12px;">${foundCert.expiryDate}</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px; font-weight: bold; color: #64748b;">Status</td>
+                            <td style="padding: 12px;"><span style="background: ${statusBg}; color: ${statusColor}; padding: 4px 12px; border-radius: 4px; font-weight: bold;">${foundCert.status}</span></td>
+                        </tr>
+                    </table>
+                `;
+                
+                // إدراج الجدول تحت حاوية البحث الرئيسية مباشرة ليكون عريضاً وواضحاً
+                document.querySelector('.search-card').after(resultContainer);
+            } else {
+                msgBox.style.display = 'block';
+                setTimeout(() => {
+                    msgBox.style.display = 'none';
+                }, 3000);
+            }
+        }
+        
+    </script>
+
+</body>
+</html>

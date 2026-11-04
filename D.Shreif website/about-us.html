@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ANA HALAL CERTIFICATION SERVICES</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* فرض صورة الخلفية بشكل قاطع وإلغاء اللون الرمادي مع زيادة الارتفاع */
+        section.page-hero {
+            background-color: transparent !important;
+            background-image: url('https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?q=80&w=1600&auto=format&fit=crop') !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            height: 450px !important;
+        }
+        
+        /* تنسيقات قسم الرؤية والرسالة */
+        .mission-vision-section {
+            padding: 60px 0;
+            background-color: #f8fafc;
+        }
+        .mission-box {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        .mission-box h3 {
+            color: #1e293b;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        .mission-box ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            color: #475569;
+            line-height: 1.8;
+        }
+        .mission-box ul li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شاشة التحميل الخضراء -->
+    <div id="preloader">
+        <div class="dots-loader">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+   <!-- Top Bar المعتمد -->
+    <div class="top-bar">
+        <div class="container top-bar-content" style="width: 100%; display: flex; justify-content: space-between; align-items: center;">
+            <span>Email: ashraffathyy11009@gmail.com</span>
+            <a href="certification-search.html" class="top-link">Certificate Search</a>
+        </div>
+    </div>
+
+    <!-- Main Header & Navigation -->
+    <header class="main-header">
+    <div class="container nav-container">
+        <div class="logo">
+            <span class="logo text">ANA HALAL CERTIFICATION SERVICES</span>
+        </div>
+        <nav>
+            <ul style="list-style: none; display: flex; gap: 18px; align-items: center; margin: 0; padding: 0;">
+                <li><a href="index.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">HOME</a></li>
+                <li><a href="about-us.html" class="active" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">ABOUT US</a></li>
+                
+                <!-- Governing Body -->
+                <li class="dropdown-parent" style="position: relative;">
+                    <a href="governing-halal-certification-committee.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">GOVERNING BODY <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-menu" style="display: none; position: absolute; top: 100%; left: 0; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; padding: 8px 0; width: 250px; border-radius: 4px; z-index: 1100; flex-direction: column;">
+                        <li><a href="governing-halal-certification-committee.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Halal Certification Committee</a></li>
+                        <li><a href="governing-halal-training-committee.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Halal Training Committee</a></li>
+                    </ul>
+                </li>
+
+                <!-- Training of Personnel -->
+                <li class="dropdown-parent" style="position: relative;">
+                    <a href="inspector.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">TRAINING OF PERSONNEL <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-menu" style="display: none; position: absolute; top: 100%; left: 0; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; padding: 8px 0; width: 230px; border-radius: 4px; z-index: 1100; flex-direction: column;">
+                        <li><a href="inspector.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Halal Inspector</a></li>
+                        <li><a href="supervisor.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Halal Supervisor</a></li>
+                        <li><a href="dhabih.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Certified Dhabih</a></li>
+                    </ul>
+                </li>
+
+                <!-- Halal Certification -->
+                <li class="dropdown-parent" style="position: relative;">
+                    <a href="halal-certification.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">HALAL CERTIFICATION <i class="fa-solid fa-chevron-down" style="font-size: 10px; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-menu" style="display: none; position: absolute; top: 100%; left: 0; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; padding: 6px 0; width: 310px; border-radius: 4px; z-index: 1100; flex-direction: column;">
+                        
+                        <!-- 1. Certification for Slaughter House/Meat Product -->
+                        <li class="sub-dropdown-parent" style="position: relative;">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px; font-weight: 500;">
+                                <span>Certification for Slaughter House/Meat Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px; margin-left: 8px;"></i>
+                            </a>
+                            <ul class="sub-menu" style="display: none; position: absolute; top: 0; left: 100%; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; padding: 6px 0; width: 250px; border-radius: 4px; z-index: 1200; flex-direction: column;">
+                                <li><a href="certi-criteria-for-personnel.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Personnel</a></li>
+                                <li><a href="criteria-for-preparation-area.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Preparation Area</a></li>
+                                <li><a href="slaughter-house.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Slaughter House</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- 2. Certification for Other Product -->
+                        <li class="sub-dropdown-parent" style="position: relative;">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px; font-weight: 500;">
+                                <span>Certification for Other Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px; margin-left: 8px;"></i>
+                            </a>
+                            <ul class="sub-menu" style="display: none; position: absolute; top: 0; left: 100%; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); list-style: none; padding: 6px 0; width: 250px; border-radius: 4px; z-index: 1200; flex-direction: column;">
+                                <li><a href="criteria-for-organisation.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Organisation</a></li>
+                                <li><a href="criteria-for-preparation-area.html" style="display: block; padding: 8px 15px; color: #333; text-decoration: none; font-size: 13px;">Criteria for Preparation Area</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- 3. Hygiene and Sanitation -->
+                        <li>
+                            <a href="hygiene-sanitation.html" style="display: block; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px; font-weight: 500;">Hygiene and Sanitation</a>
+                        </li>
+
+                        <!-- 4. Halal Certification Procedure -->
+                        <li>
+                            <a href="halal-certification-procedure.html" style="display: block; padding: 10px 15px; color: #333; text-decoration: none; font-size: 13px; font-weight: 500;">Halal Certification Procedure</a>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <li><a href="enquiry-form.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">ENQUIRY</a></li>
+                <li><a href="contact-us.html" style="text-decoration: none; color: #333; font-weight: 600; font-size: 13px;">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+    </header>
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>About Us</h1>
+            <div class="breadcrumb">
+                <a href="index.html" style="color: #cbd5e1; text-decoration: none;">HOME</a> > ABOUT US
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content-section" style="padding: 60px 0;">
+        <div class="container grid-2">
+            <div class="text-side">
+                <span class="sub-title" style="color: #16a34a; font-weight: bold;">WE ARE</span>
+                <h2>International Islamic Fiqh Academy (IIFA)</h2>
+                <p>ANA HALAL CERTIFICATION SERVICES has been started to provide job oriented training to Muslim Youth for preparation of Islamic Food and also run the awareness campaign for food and Nutrition among the Muslims.</p>
+                <p>Our organization works dedicatedly to ensure standard quality awareness, proper training, and transparent community service.</p>
+            </div>
+            <div class="image-side">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=800&auto=format&fit=crop" alt="About Us" style="border-radius: 12px; width: 100%;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision-section" id="mission">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <span style="color: #16a34a; font-weight: bold; text-transform: uppercase;">ANA HALAL CERTIFICATION SERVICES</span>
+                <h2 style="font-size: 32px; color: #1e293b; margin-top: 5px;">Mission & Vision</h2>
+            </div>
+            
+            <div class="mission-box">
+                <h3 style="text-align: center;">Mission & Vision</h3>
+                <ul>
+                    <li>To Educate communities for the ANA HALAL CERTIFICATION SERVICES.</li>
+                    <li>Trained the Muslim Youth for Halal Food Preparation.</li>
+                    <li>Trained the Halal Inspector.</li>
+                    <li>Conduct Inspection and Halal Certify Product and Organization.</li>
+                </ul>
+                
+                <h4 style="margin-top: 30px; margin-bottom: 15px; color: #1e293b; text-align: center;">All the Revenue receipt will be spent on the following:</h4>
+                <ul>
+                    <li>Distribution of Literature for Islamic food.</li>
+                    <li>Distribution of Books and Scholarships to needy Muslims Students.</li>
+                    <li>Organizing Urs at the dargahe Chupshahvali and dargahe Madani Campus.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" style="background-color: #0f172a; color: #cbd5e1; padding: 50px 0 20px 0;">
+        <div class="container footer-grid" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 30px;">
+            <div class="footer-col" style="flex: 1; min-width: 280px;">
+                <div class="footer-logo" style="margin-bottom: 15px;">
+                    <span style="color: #ffffff; font-weight: bold;">ANA HALAL CERTIFICATION SERVICES</span>
+                </div>
+                <p>ANA HALAL CERTIFICATION SERVICES is a registered society.</p>
+                <p>ANA HALAL CERTIFICATION SERVICES has been started to provide Job Oriented training to Muslim Youth for preparation of Islamic Food and also run the awareness campaign for food and Nutrition among the Muslims.</p>
+            </div>
+            <div class="footer-col" style="flex: 1; min-width: 200px;">
+                <h4 style="color: #ffffff; margin-bottom: 15px; border-bottom: 2px solid #16a34a; display: inline-block; padding-bottom: 5px;">Company</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 8px;"><a href="index.html" style="color: #cbd5e1; text-decoration: none;">Home</a></li>
+                    <li style="margin-bottom: 8px;"><a href="about-us.html" style="color: #cbd5e1; text-decoration: none;">About ANA HALAL CERTIFICATION SERVICES</a></li>
+                    <li style="margin-bottom: 8px;"><a href="about-us.html#mission" style="color: #cbd5e1; text-decoration: none;">Mission and Vision</a></li>
+                    <li style="margin-bottom: 8px;"><a href="certification-search.html" style="color: #cbd5e1; text-decoration: none;">Find Your Company</a></li>
+                    <li style="margin-bottom: 8px;"><a href="enquiry-form.html" style="color: #cbd5e1; text-decoration: none;">Enquiry Form</a></li>
+                    <li style="margin-bottom: 8px;"><a href="contact-us.html" style="color: #cbd5e1; text-decoration: none;">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright-bar" style="border-top: 1px solid #1e293b; margin-top: 30px; padding-top: 20px; text-align: center;">
+            <p>copyright@2026. ANA HALAL CERTIFICATION SERVICES. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.style.opacity = '0';
+                setTimeout(() => { preloader.style.display = 'none'; }, 500);
+            }, 600);
+        });
+    </script>
+</body>
+</html>

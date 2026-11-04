@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Certificates - Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { background-color: #f0f0f1; color: #3c434a; display: flex; height: 100vh; overflow: hidden; }
+        
+        .sidebar { width: 180px; background: #1d2327; color: #fff; display: flex; flex-direction: column; }
+        .sidebar .logo { padding: 20px; font-size: 14px; font-weight: bold; background: #2c3338; color: #72aee6; }
+        .sidebar .menu-title { padding: 15px 20px 5px; font-size: 12px; color: #999; font-weight: bold; }
+        .sidebar ul { list-style: none; }
+        .sidebar li { padding: 10px 20px; font-size: 13px; color: #c3c4c7; cursor: pointer; }
+        .sidebar li.active, .sidebar li:hover { background: #2c3338; color: #fff; }
+        .sidebar li a { color: inherit; text-decoration: none; display: block; }
+
+        .main-content { flex: 1; display: flex; flex-direction: column; overflow-y: auto; }
+        .top-bar { background: #fff; padding: 15px 30px; border-bottom: 1px solid #dcdcde; display: flex; justify-content: space-between; align-items: center; }
+        .top-bar h1 { font-size: 20px; font-weight: 600; }
+        .btn-add { background: #2271b1; color: #fff; padding: 8px 15px; border-radius: 4px; text-decoration: none; font-size: 13px; font-weight: 600; }
+        .btn-add:hover { background: #135e96; }
+
+        .content-body { padding: 30px; }
+        table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #c3c4c7; box-shadow: 0 1px 1px rgba(0,0,0,0.04); }
+        th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #c3c4c7; font-size: 13px; }
+        th { background: #fbfbfc; font-weight: 600; color: #1d2327; }
+        tr:hover { background: #f6f7f7; }
+        .badge { padding: 4px 8px; border-radius: 3px; font-size: 11px; font-weight: bold; }
+        .badge.active { background: #d4edda; color: #155724; }
+        .badge.expired { background: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="logo">ANA HALAL CERTIFICATION SERVICES ADMIN</div>
+        <div class="menu-title">Certificates</div>
+        <ul>
+            <li class="active"><a href="admin-list.html">All Certificates</a></li>
+            <li><a href="admin-add.html">Add New Certificate</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="top-bar">
+            <h1>Certificates</h1>
+            <a href="admin-add.html" class="btn-add">Add New</a>
+        </div>
+
+        <div class="content-body">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Certificate Number</th>
+                        <th>Company Name</th>
+                        <th>Provider</th>
+                        <th>Status</th>
+                        <th>Expiry Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="certTableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script type="module">
+        import { auth, db, collection, getDocs, doc, deleteDoc, onAuthStateChanged } from '../firebase-config.js';
+
+        const tbody = document.getElementById('certTableBody');
+        let certificates = [];
+
+        onAuthStateChanged(auth, async (user) => {
+            if (!user) { window.location.href = 'index.html'; return; }
+            await loadCerts();
+        });
+
+        async function loadCerts() {
+            tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#666;">Loading...</td></tr>`;
+            try {
+                const snap = await getDocs(collection(db, 'certificates'));
+                certificates = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+                renderTable();
+            } catch (err) {
+                tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#d63638;">Error: ${err.message}</td></tr>`;
+            }
+        }
+
+        function renderTable() {
+            tbody.innerHTML = '';
+            if (certificates.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="7" style="text-align: center; color: #666;">No certificates found. Click 'Add New' to create one.</td></tr>`;
+                return;
+            }
+            certificates.forEach((cert, index) => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td><strong>${cert.title}</strong></td>
+                    <td>${cert.number}</td>
+                    <td>${cert.companyName}</td>
+                    <td>${cert.provider}</td>
+                    <td><span class="badge ${cert.status.toLowerCase()}">${cert.status}</span></td>
+                    <td>${cert.expiryDate}</td>
+                    <td>
+                        <button onclick="editCert(${index})" style="background: #2271b1; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; margin-right: 6px;">Edit</button>
+                        <button onclick="deleteCert(${index})" style="background: #ef4444; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer;">Delete</button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+                window.deleteCert = async function(index) {
+            if (confirm('Are you sure you want to delete this certificate?')) {
+                await deleteDoc(doc(db, 'certificates', certificates[index].docId));
+                await loadCerts();
+            }
+        };
+
+        window.editCert = function(index) {
+            window.location.href = '/admin_panel/admin-add.html?edit=' + encodeURIComponent(certificates[index].docId);
+        };
+    </script>
+</body>
+</html>

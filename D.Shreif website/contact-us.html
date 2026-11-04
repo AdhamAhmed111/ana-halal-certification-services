@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ANA HALAL CERTIFICATION SERVICES</title>
+    <link rel="stylesheet" href="style.css">
+     <style>
+        /* تنسيق الخلفية والصورة لصفحة الـ Contact */
+        .page-hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80') !important;
+            background-size: cover !important;
+            background-position: center !important;
+            padding: 60px 0;
+        }
+        .page-hero-content {
+            text-align: center;
+            color: #ffffff;
+        }
+        .page-hero-content h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+        .breadcrumb a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+
+        /* تنسيق شاشة التحميل (Preloader) والدوتس */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #16a34a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        .dot-spinner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .dot-spinner .dot {
+            width: 14px !important;
+            height: 14px !important;
+            background-color: #ffffff !important;
+            border-radius: 50% !important;
+            border: none !important;
+            box-shadow: none !important;
+            animation: bounce 1.2s infinite ease-in-out both;
+        }
+
+        .dot-spinner .dot:nth-child(2) { animation-delay: -0.2s; }
+        .dot-spinner .dot:nth-child(3) { animation-delay: -0.4s; }
+        .dot-spinner .dot:nth-child(4) { animation-delay: -0.6s; }
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1.0); }
+        }
+</style>   
+</head>
+<body>
+
+    <!-- Preloader (شاشة التحميل الخضراء) -->
+    <div id="preloader">
+        <div class="dot-spinner">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span>Email: ashraffathyy11009@gmail.com</span>
+            <a href="certification-search.html" class="top-link">Certificate Search</a>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+   <header class="main-header">
+    <div class="container nav-container">
+        <div class="logo">
+            <span class="logo-text">ANA HALAL CERTIFICATION SERVICES</span>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about-us.html">ABOUT US</a></li>
+                
+                <li class="dropdown-parent">
+                    <a href="governing-halal-certification-committee.html">GOVERNING BODY <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="governing-halal-certification-committee.html">Halal Certification Committee</a></li>
+                        <li><a href="governing-halal-training-committee.html">Halal Training Committee</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown-parent">
+                    <a href="inspector.html">TRAINING OF PERSONNEL <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="inspector.html">Criteria for Halal Inspector</a></li>
+                        <li><a href="supervisor.html">Criteria for Halal Supervisor</a></li>
+                        <li><a href="dhabih.html">Criteria for Certified Dhabih</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown-parent">
+                    <a href="halal-certification.html">
+                        HALAL CERTIFICATION <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li class="sub-dropdown-parent">
+                            <a href="javascript:void(0);" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span>Certification for Slaughter House/Meat Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
+                            </a>
+                            <ul class="sub-menu">
+                                <li><a href="certi-criteria-for-personnel.html">Criteria for Personnel</a></li>
+                                <li><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                                <li><a href="slaughter-house.html">Criteria for Slaughter House</a></li>
+                            </ul>
+                        </li>
+                        <li class="sub-dropdown-parent">
+                            <a href="certification-for-other-product.html" style="display: flex; justify-content: space-between; align-items: center;">
+                                <span>Certification for Other Product</span>
+                                <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
+                            </a>
+                            <ul class="sub-menu">
+                                <li><a href="criteria-for-preparation-area.html">Criteria for Preparation Area</a></li>
+                                <li><a href="criteria-for-organisation.html">Criteria for Organisation</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="hygiene-sanitation.html">Hygiene and Sanitation</a></li>
+                        <li><a href="halal-certification-procedure.html">Halal Certification Procedure</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="enquiry-form.html">ENQUIRY</a></li>
+                <li><a href="contact-us.html" class="active">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- Page Hero Banner with Direct Style to Force Image Display -->
+    <section class="page-hero" style="background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80') !important; background-size: cover !important; background-position: center !important;">
+        <div class="page-hero-content" style="position: relative; z-index: 2; text-align: center; color: #ffffff; padding-top: 150px; padding-bottom: 80px;">
+            <h1>Contact Us</h1>
+            <div class="breadcrumb">
+                <a href="index.html" style="color: #cbd5e1; text-decoration: none;">HOME</a> &gt; CONTACT US
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content Section -->
+    <section class="contact-page-section">
+        <div class="container contact-grid-2">
+            
+            <!-- Left Side: Form -->
+            <div class="contact-form-side">
+                <h3 class="section-sub-title">Contact Enquiry</h3>
+                <form name="contact" method="POST" data-netlify="true">
+                    <input type="hidden" name="form-name" value="contact">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Applicant Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Contact Number">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Email Id">
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" placeholder="Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit-green">SEND MESSAGE</button>
+                </form>
+            </div>
+
+            <!-- Right Side: Contact Info -->
+            <div class="contact-info-side">
+                <h3 class="section-sub-title">Contact Info to</h3>
+                <div class="info-card-box">
+                    <div class="info-icon">
+                        <span>✉</span>
+                    </div>
+                    <div class="info-details">
+                        <h4>Email Id</h4>
+                        <p>info@anahalalcert.com</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <span>ANA HALAL CERTIFICATION SERVICES</span>
+                </div>
+                <p>ANA HALAL CERTIFICATION SERVICES is a registered society.</p>
+                <p>ANA HALAL CERTIFICATION SERVICES has been started to provide Job Oriented training to Muslim Youth for preparation of Islamic Food and also r...</p>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About ANA HALAL CERTIFICATION SERVICES</a></li>
+                    <li><a href="governing-body.html">Mission and Vision</a></li>
+                    <li><a href="certification-search.html">Find Your Company</a></li>
+                    <li><a href="enquiry-form.html">Enquiry Form</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright-bar">
+            <p>copyright@2026. ANA HALAL CERTIFICATION SERVICES. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script لإخفاء شاشة التحميل -->
+    <script>
+        window.addEventListener('load', function () {
+            const preloader = document.getElementById('preloader');
+            if(preloader) {
+                setTimeout(() => {
+                    preloader.style.opacity = '0';
+                    setTimeout(() => { preloader.style.display = 'none'; }, 500);
+                }, 600);
+            }
+        });
+    </script>
+
+</body>
+</html>
