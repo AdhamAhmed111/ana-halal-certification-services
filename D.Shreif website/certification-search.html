@@ -236,8 +236,14 @@
 
     <!-- Script لإظهار رسالة الخطأ لثانية واحدة ثم إخفائها -->
     <script type="module">
-        import { db, doc, getDoc, certId } from './firebase-config.js';
+        import { db, doc, getDoc, certId, esc } from './firebase-config.js';
         window.fetchCert = async function(num) {
+            const snap = await getDoc(doc(db, 'certificates', certId(num)));
+            if (!snap.exists()) return null;
+            const d = snap.data();
+            for (const k in d) d[k] = esc(d[k]);
+            return d;
+        };
             const snap = await getDoc(doc(db, 'certificates', certId(num)));
             return snap.exists() ? snap.data() : null;
         };
