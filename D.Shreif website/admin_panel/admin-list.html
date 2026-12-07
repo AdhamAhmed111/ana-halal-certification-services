@@ -70,7 +70,7 @@
     </div>
 
     <script type="module">
-        import { auth, db, collection, getDocs, doc, deleteDoc, onAuthStateChanged } from '../firebase-config.js';
+        import { auth, db, collection, getDocs, doc, deleteDoc, onAuthStateChanged, signOut, esc } from '../firebase-config.js';
 
         const tbody = document.getElementById('certTableBody');
         let certificates = [];
@@ -84,10 +84,14 @@
             tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#666;">Loading...</td></tr>`;
             try {
                 const snap = await getDocs(collection(db, 'certificates'));
-                certificates = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+                certificates = snap.docs.map(d => {
+                    const data = d.data();
+                    for (const k in data) data[k] = esc(data[k]);
+                    return { docId: d.id, ...data };
+                });
                 renderTable();
             } catch (err) {
-                tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#d63638;">Error: ${err.message}</td></tr>`;
+                tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#d63638;">Error: ${esc(err.message)}</td></tr>`;
             }
         }
 
