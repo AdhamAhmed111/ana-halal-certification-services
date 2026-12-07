@@ -23,3 +23,4 @@ export const certId = (n) => encodeURIComponent(String(n).trim().toLowerCase());
 export { collection, doc, getDoc, getDocs, setDoc, deleteDoc,
          signInWithEmailAndPassword, signOut, onAuthStateChanged };
 setPersistence(auth, browserSessionPersistence);
+export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
