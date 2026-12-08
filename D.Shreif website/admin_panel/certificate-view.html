@@ -42,13 +42,14 @@
     <div class="cert-container" id="certContent"></div>
 
     <script type="module">
-        import { db, doc, getDoc, certId } from '../firebase-config.js';
+        import { db, doc, getDoc, certId, esc } from '../firebase-config.js';
         const urlParams = new URLSearchParams(window.location.search);
         const certNumber = urlParams.get('number');
         let cert = null;
         if (certNumber) {
             const snap = await getDoc(doc(db, 'certificates', certId(certNumber)));
             cert = snap.exists() ? snap.data() : null;
+            if (cert) for (const k in cert) cert[k] = esc(cert[k]);
         }
 
        
