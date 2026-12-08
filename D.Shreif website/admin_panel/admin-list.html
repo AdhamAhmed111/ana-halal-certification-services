@@ -111,6 +111,7 @@
                     <td><span class="badge ${cert.status.toLowerCase()}">${cert.status}</span></td>
                     <td>${cert.expiryDate}</td>
                     <td>
+                        <button onclick="viewCert(${index})" style="background: #16a34a; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; margin-right: 6px;">View</button>
                         <button onclick="editCert(${index})" style="background: #2271b1; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; margin-right: 6px;">Edit</button>
                         <button onclick="deleteCert(${index})" style="background: #ef4444; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer;">Delete</button>
                     </td>
@@ -125,7 +126,9 @@
                 await loadCerts();
             }
         };
-
+             window.viewCert = function(index) {
+                window.open('certificate-view.html?number=' + encodeURIComponent(decodeURIComponent(certificates[index].docId)), '_blank');
+        };
         window.editCert = function(index) {
             window.location.href = '/admin_panel/admin-add.html?edit=' + encodeURIComponent(certificates[index].docId);
         };
