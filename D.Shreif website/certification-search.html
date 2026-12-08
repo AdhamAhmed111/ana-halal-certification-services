@@ -234,8 +234,7 @@
         </div>
     </footer>
 
-    <!-- Script لإظهار رسالة الخطأ لثانية واحدة ثم إخفائها -->
-    <script type="module">
+   <script type="module">
         import { db, doc, getDoc, certId, esc } from './firebase-config.js';
         window.fetchCert = async function(num) {
             const snap = await getDoc(doc(db, 'certificates', certId(num)));
@@ -243,9 +242,6 @@
             const d = snap.data();
             for (const k in d) d[k] = esc(d[k]);
             return d;
-        };
-            const snap = await getDoc(doc(db, 'certificates', certId(num)));
-            return snap.exists() ? snap.data() : null;
         };
     </script>
     <script>
